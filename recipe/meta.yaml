@@ -3,7 +3,7 @@
 
 package:
   name: r-htmlutils
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 14e92d45743a9adf21aab726be7d1aacdc901eae443da896b149a657183a8ec4
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
